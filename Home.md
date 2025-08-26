@@ -1,6 +1,4 @@
 # Md-Agenda.Nvim Documentation
-[Software Docs](1tvytC.md)
-{.nav}
 
 ![Stars](https://img.shields.io/github/stars/zenarvus/md-agenda.nvim?style=flat-square&labelColor=black&color=white&label=STARS) ![Forks](https://img.shields.io/github/forks/zenarvus/md-agenda.nvim?style=flat-square&labelColor=black&color=white&label=FORKS) ![Issues](https://img.shields.io/github/issues/zenarvus/md-agenda.nvim?style=flat-square&labelColor=black&color=white&label=ISSUES) ![License](https://img.shields.io/badge/License-GPL%20V3-white?style=flat-square&labelColor=black&label=LICENSE)
 

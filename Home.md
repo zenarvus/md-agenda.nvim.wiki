@@ -1,19 +1,6 @@
 # Md-Agenda.Nvim Documentation
 
-![Stars](https://img.shields.io/github/stars/zenarvus/md-agenda.nvim?style=flat-square&labelColor=black&color=white&label=STARS) ![Forks](https://img.shields.io/github/forks/zenarvus/md-agenda.nvim?style=flat-square&labelColor=black&color=white&label=FORKS) ![Issues](https://img.shields.io/github/issues/zenarvus/md-agenda.nvim?style=flat-square&labelColor=black&color=white&label=ISSUES) ![License](https://img.shields.io/badge/License-GPL%20V3-white?style=flat-square&labelColor=black&label=LICENSE)
-
 A Markdown time and task management plugin for NeoVim, inspired by org-agenda.
-
-## Showcase
-![md-agenda-agenda.png](https://zenarvus.com/media/content/md-agenda-agenda.png)
-
-![md-agenda-habits.png](https://zenarvus.com/media/content/md-agenda-habits.png)
-
-## Features
-- A task system like Org-Agenda but using Markdown syntax!
-- A multi-page agenda view with easy navigation and filtering.
-- Habit tracking with a consistency graph.
-- An Org-Super-Agenda style single-page dashboard view.
 
 ## Installation And Configuration
 This plugin requires [ripgrep](https://github.com/BurntSushi/ripgrep) to work!

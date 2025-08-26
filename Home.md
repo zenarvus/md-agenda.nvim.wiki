@@ -109,13 +109,6 @@ This plugin requires [ripgrep](https://github.com/BurntSushi/ripgrep) to work!
 },
 ```
 
-## Roadmap
-- Use a custom function for folding instead of markers. (Help needed, low priority)
-- Update the parent task's progress indicator and type when a subtask is done. (Medium priority)
-- Make plugin buffers more stylish.
-- Implement different sorting options in agenda view and dashboard.
-***
-
 ## Agenda Item Structure
 **By default, this plugin only considers markdown headers starting with these strings as agenda items:**
 

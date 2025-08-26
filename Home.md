@@ -4,13 +4,6 @@
 
 A Markdown time and task management plugin for NeoVim, inspired by org-agenda.
 
-[View On Github](https://github.com/zenarvus/md-agenda.nvim)
-
-***
-
-## Table of Contents
-<div id="toc"></div><script>loadToc()</script>
-
 ## Showcase
 ![md-agenda-agenda.png](https://zenarvus.com/media/content/md-agenda-agenda.png)
 

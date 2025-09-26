@@ -33,10 +33,6 @@ This plugin requires [ripgrep](https://github.com/BurntSushi/ripgrep) to work!
             -- Number of future days to show in the habit view.
             -- Default: 3
             habitViewFutureItems=3,
- 
-            -- For folding logbook entries.
-            -- Default: {{{,}}}
-            foldmarker="{{{,}}}",
 
             -- Custom types that you can use instead of TODO.
             -- Default: {}
@@ -100,6 +96,9 @@ This plugin requires [ripgrep](https://github.com/BurntSushi/ripgrep) to work!
 
         vim.keymap.set('n', '<A-s>', ":TaskScheduled<CR>")
         vim.keymap.set('n', '<A-d>', ":TaskDeadline<CR>")
+
+        -- Optional: Set a foldmethod to use when folding the logbook entries.
+        vim.o.foldmethod = "marker" -- "marker", "syntax" or "expr"
 
         -- Optional: Create a custom agenda view command to only show the tasks with specific tags
         vim.api.nvim_create_user_command("WorkAgenda", function()

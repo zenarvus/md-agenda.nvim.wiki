@@ -99,6 +99,7 @@ This plugin requires [ripgrep](https://github.com/BurntSushi/ripgrep) to work!
 
         -- Optional: Set a foldmethod to use when folding the logbook entries.
         vim.o.foldmethod = "marker" -- "marker", "syntax" or "expr"
+        -- Note: When navigating to buffers with Telescope, "syntax" and "expr" do not work until a write happens.
 
         -- Optional: Create a custom agenda view command to only show the tasks with specific tags
         vim.api.nvim_create_user_command("WorkAgenda", function()

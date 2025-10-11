@@ -26,6 +26,11 @@ This plugin requires [ripgrep](https://github.com/BurntSushi/ripgrep) to work!
             -- Number of days before the scheduled time to show a reminder for the task in the agenda view. 
             -- Default: 10
             remindScheduledInDays=10,
+            -- "vertical" or "horizontal"
+            -- Default: "horizontal"
+            agendaViewSplitOrientation="horizontal",
+
+            -----
             
             -- Number of past days to show in the habit view.
             -- Default: 24
@@ -33,12 +38,19 @@ This plugin requires [ripgrep](https://github.com/BurntSushi/ripgrep) to work!
             -- Number of future days to show in the habit view.
             -- Default: 3
             habitViewFutureItems=3,
+            -- "vertical" or "horizontal"
+            -- Default: "horizontal"
+            habitViewSplitOrientation="horizontal",
 
             -- Custom types that you can use instead of TODO.
             -- Default: {}
             -- The plugin will give an error if you use RGB colors (e.g. #ffffff)
             customTodoTypes={SOMEDAY="magenta"}, -- A map of item type and its color
 
+            -- "vertical" or "horizontal"
+            -- Default: "horizontal"
+            dashboardSplitOrientation="horizontal"
+            -- Set the dashboard view.
             dashboard = {
                 {"All TODO Items", -- Group name
                     {
@@ -98,8 +110,9 @@ This plugin requires [ripgrep](https://github.com/BurntSushi/ripgrep) to work!
         vim.keymap.set('n', '<A-d>', ":TaskDeadline<CR>")
 
         -- Optional: Set a foldmethod to use when folding the logbook entries.
+        -- The plugin tries to respect to the user default.
         vim.o.foldmethod = "marker" -- "marker", "syntax" or "expr"
-        -- Note: When navigating to buffers with Telescope, "syntax" and "expr" do not work until a write happens.
+        -- Note: When navigating to the buffers with Telescope, "syntax" and "expr" options may not work properly.
 
         -- Optional: Create a custom agenda view command to only show the tasks with specific tags
         vim.api.nvim_create_user_command("WorkAgenda", function()

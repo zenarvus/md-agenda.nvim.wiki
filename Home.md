@@ -30,6 +30,8 @@ This plugin requires [ripgrep](https://github.com/BurntSushi/ripgrep) to work!
             -- Default: "horizontal"
             agendaViewSplitOrientation="horizontal",
 
+            logbookFolding=true, -- Enable/disable custom logbook "expr" and "syntax" folding.
+
             -----
             
             -- Number of past days to show in the habit view.
